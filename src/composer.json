@@ -1,0 +1,17 @@
+{
+    "name": "mibtech/patient-management-system",
+    "description": "Patient Management Module with PHP, MySQL, Smarty Templates, and AdminLTE",
+    "type": "project",
+    "require": {
+        "php": "^7.4",
+        "smarty/smarty": "^5.3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "PatientManagement\\": "classes/"
+        }
+    },
+    "config": {
+        "vendor-dir": "vendor"
+    }
+}
